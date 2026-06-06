@@ -96,7 +96,7 @@
             <p>2025</p>
             <h2>EDUCATIONAL APP CONCEPT</h2>
             <TechBanner tools={[
-                "Hugging Face Transformers", "FastAPI", "Wikipeadiaapi", "Blender", "Godot Engine"
+                "Hugging Face Transformers", "FastAPI", "Wikipediaapi", "Blender", "Godot Engine"
             ]} 
             />
             <p>
