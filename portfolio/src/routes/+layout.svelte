@@ -1,7 +1,7 @@
 <script lang="ts">
     import './layout.css';
 
-    const logo : string = '/ghlg.jpg'
+    const logo : string = '/pibb2.png'
     let name = "WONGSAPAT THOMYA";
     let letters = name.split('');
 

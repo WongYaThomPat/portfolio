@@ -29,6 +29,12 @@
 
     let telemed_links: string[] = Object.values(telemed_files);
 
+    const pak_files = import.meta.glob<string>(
+        '/src/lib/images/pak/*.png', { eager: true, query: '?url', import: 'default' }
+    );
+
+    let pak_links: string[] = Object.values(pak_files);
+
     let { data }: PageProps = $props();
 </script>
 
@@ -82,6 +88,34 @@
             </div>
         </div>
         <MediaSlot img_links={telemed_links} />
+    </div>
+
+    <div class="entry">
+        <Viewer model_path="/models/wikiguy.glb"/>
+        <div class="datalog">
+            <p>2025</p>
+            <h2>EDUCATIONAL APP CONCEPT</h2>
+            <TechBanner tools={[
+                "Hugging Face Transformers", "FastAPI", "Wikipeadiaapi", "Blender", "Godot Engine"
+            ]} 
+            />
+            <p>
+                An educational game where players build a 3D mind map by bridging concepts together. 
+                Godot handles the frontend, while a Python backend caches Wikipedia data locally. 
+                When a player explains a connection, a sentence transformer checks for similarity against the articles, 
+                and a small LLM validates the accuracy.
+            </p>
+            <div class='extras'>
+                <p>:</p>
+                <a href="https://youtu.be/RmHpYIUDsm0" 
+                    target="_blank" 
+                    rel="noopener noreferrer"
+                >
+                    DEMO
+                </a>
+            </div>
+        </div>
+        <MediaSlot img_links={pak_links} />
     </div>
 
     <div class="entry">
