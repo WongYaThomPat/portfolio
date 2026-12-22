@@ -23,7 +23,7 @@
         
         <div class='links'>
             <a href="contact">Contact Me</a>
-            <a href="/pdf/WT_RESUME.pdf" download>Download Resume</a>
+            <a href="/pdf/CV_Wongsapat_Thomya.pdf" download>Download Resume</a>
         </div>
     </header>
 
